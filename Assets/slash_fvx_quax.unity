@@ -145,13 +145,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 68668474}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.1566872, y: -0.106094725, z: -0.5663425, w: 0.8021529}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0.73908585, y: 0.3958089, z: -0.4187562, w: 0.34889936}
+  m_LocalPosition: {x: 0.001812011, y: -0.0057187118, z: -0.0004787445}
   m_LocalScale: {x: 0.68738, y: 0.69611, z: 0.17811143}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1565278969}
-  m_LocalEulerAnglesHint: {x: -21.811, y: 0.449, z: -70.533}
+  m_LocalEulerAnglesHint: {x: -10.617, y: 114.387, z: -116.803}
 --- !u!199 &68668476
 ParticleSystemRenderer:
   serializedVersion: 7
@@ -314,7 +314,7 @@ ParticleSystem:
       serializedVersion: 2
       minMaxState: 0
       minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 0.7905661, g: 0.892394, b: 1, a: 1}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}
@@ -2465,13 +2465,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 490977454}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: -0.26960027, y: 0.70747775, z: -0.27874094, w: 0.59084207}
+  m_LocalPosition: {x: 0.001812011, y: -0.0057187118, z: -0.0004787445}
   m_LocalScale: {x: 0.49453828, y: 0.44305557, z: 0.13082151}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1565278969}
-  m_LocalEulerAnglesHint: {x: -90, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 4.349, y: 98.444, z: -45.472}
 --- !u!199 &490977456
 ParticleSystemRenderer:
   serializedVersion: 7
@@ -2634,7 +2634,7 @@ ParticleSystem:
       serializedVersion: 2
       minMaxState: 0
       minColor: {r: 1, g: 1, b: 1, a: 1}
-      maxColor: {r: 1, g: 1, b: 1, a: 1}
+      maxColor: {r: 0.7905661, g: 0.892394, b: 1, a: 1}
       maxGradient:
         serializedVersion: 2
         key0: {r: 1, g: 1, b: 1, a: 1}
