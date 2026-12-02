@@ -861,7 +861,7 @@ MonoBehaviour:
     m_Value:
       m_Type:
         m_SerializableType: UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"x":140.0,"y":0.0,"z":0.0}'
+      m_SerializableObject: '{"x":-162.0,"y":0.0,"z":0.0}'
     m_Space: -1
   m_Property:
     name: _Angle
@@ -1940,7 +1940,7 @@ MonoBehaviour:
     m_Value:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: 4
+      m_SerializableObject: 5
     m_Space: -1
   m_Property:
     name: _scale
@@ -1972,7 +1972,7 @@ MonoBehaviour:
     m_Value:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: -4
+      m_SerializableObject: 20
     m_Space: -1
   m_Property:
     name: _speed
@@ -2004,7 +2004,7 @@ MonoBehaviour:
     m_Value:
       m_Type:
         m_SerializableType: System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089
-      m_SerializableObject: -0.45
+      m_SerializableObject: -0.78
     m_Space: -1
   m_Property:
     name: _power
@@ -2697,7 +2697,7 @@ MonoBehaviour:
     m_Value:
       m_Type:
         m_SerializableType: UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-      m_SerializableObject: '{"x":140.0,"y":0.0,"z":0.0}'
+      m_SerializableObject: '{"x":-160.0,"y":0.0,"z":0.0}'
     m_Space: -1
   m_Property:
     name: _Angle
