@@ -4,10 +4,11 @@ using UnityEngine.UI;
 public class hpHandler : MonoBehaviour
 {
     private float Maxhealth = 100f;
-    private float Health;
+    [SerializeField] private float Health;
     [SerializeField] private Slider HealthSlider;
     [SerializeField] private Graphic FillImage;
     private AttacksManager attacksManager;
+ 
 
     void Start()
     {
@@ -28,7 +29,6 @@ public class hpHandler : MonoBehaviour
 
     void Update()
     {
-        Health = (int)attacksManager.EnemyHealth;
         HealthSlider.maxValue = Maxhealth;
         HealthSlider.value = Health;
 

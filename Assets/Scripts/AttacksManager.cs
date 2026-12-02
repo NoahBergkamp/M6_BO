@@ -24,7 +24,7 @@ public class AttacksManager : MonoBehaviour
 
     private int attackOrder;
 
-    public int EnemyHealth { get => enemyHealth; }
+    
     void Start()
     {
         enemyHealth = (int)enemy.health;

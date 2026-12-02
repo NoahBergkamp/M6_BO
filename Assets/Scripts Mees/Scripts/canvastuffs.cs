@@ -32,13 +32,13 @@ public class canvastuffs : MonoBehaviour
             SwitchMenu(active == menu1 ? 1 : 2);
         }
 
-        if (Input.GetKeyDown(KeyCode.UpArrow))
+        if (Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.W))
         {
             arrowindex++;
             MoveArrow();
         }
 
-        if (Input.GetKeyDown(KeyCode.DownArrow))
+        if (Input.GetKeyDown(KeyCode.DownArrow) || Input.GetKeyDown(KeyCode.S))
         {
             arrowindex--;
             MoveArrow();
