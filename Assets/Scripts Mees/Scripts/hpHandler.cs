@@ -1,12 +1,15 @@
 using UnityEngine;
 using UnityEngine.UI;
 
+
 public class hpHandler : MonoBehaviour
 {
-    public float Maxhealth = 100f;
-    public float Health = 100f;
+    private float Maxhealth = 100f;
+    private float Health = 100f;
     [SerializeField] private Slider HealthSlider;
     [SerializeField] private Graphic FillImage;
+    [SerializeField] private TMPro.TextMeshProUGUI HealthText;
+
 
     void Start()
     {
@@ -45,6 +48,8 @@ public class hpHandler : MonoBehaviour
         {
             FillImage.color = Color.green;
         }
+
+        HealthText.text = $"{Health}/{Maxhealth}";
     }
     private Image CreateFill()
     {
