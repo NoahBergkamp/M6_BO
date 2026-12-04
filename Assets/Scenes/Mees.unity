@@ -759,67 +759,6 @@ RectTransform:
   m_AnchoredPosition: {x: -207, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &415194669
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 415194670}
-  - component: {fileID: 415194672}
-  - component: {fileID: 415194671}
-  m_Layer: 0
-  m_Name: FadeManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &415194670
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 415194669}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1093.5519, y: 432.18857, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &415194671
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 415194669}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d0254d9e3b2245e48af8fe13259c0ed5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
---- !u!114 &415194672
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 415194669}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61db14dbe1189434cb039c527b84e8f6, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FadeInOut
-  canvasGroup: {fileID: 0}
-  fadeIn: 0
-  fadeOut: 0
-  fadeDuration: 1
 --- !u!1 &429873628
 GameObject:
   m_ObjectHideFlags: 0
@@ -1026,7 +965,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &659218498
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1119,7 +1058,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeInOut
   canvasGroup: {fileID: 659218502}
   fadeIn: 0
-  fadeOut: 0
+  fadeOut: 1
   fadeDuration: 1
 --- !u!1 &697923731
 GameObject:
@@ -2949,7 +2888,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeInOut
   canvasGroup: {fileID: 803541500}
   fadeIn: 0
-  fadeOut: 0
+  fadeOut: 1
   fadeDuration: 1
 --- !u!114 &1270002017
 MonoBehaviour:
@@ -4488,7 +4427,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 1907991920}
   - {fileID: 1485824136}
-  - {fileID: 415194670}
   - {fileID: 1473629938}
   - {fileID: 911515652}
   - {fileID: 1270002015}
