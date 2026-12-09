@@ -2888,7 +2888,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FadeInOut
   canvasGroup: {fileID: 803541500}
   fadeIn: 0
-  fadeOut: 1
+  fadeOut: 0
   fadeDuration: 1
 --- !u!114 &1270002017
 MonoBehaviour:
