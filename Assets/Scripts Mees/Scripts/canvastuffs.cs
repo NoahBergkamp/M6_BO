@@ -11,15 +11,18 @@ public class canvastuffs : MonoBehaviour
         public Transform[] arrowstuffs;
         public Button firstButton;
     }
-
+    private int currentMenuId = -1;
     [SerializeField] MenuData menu1;
     [SerializeField] MenuData menu2;
+    AttacksManager attackManager;
 
     private MenuData currentMenu;
     private int arrowindex;
+    public int ArrowIndex { get { return arrowindex; } }
 
     private void Start()
     {
+        attackManager = FindAnyObjectByType<AttacksManager>();
         SwitchMenu(1);
     }
 
@@ -60,10 +63,24 @@ public class canvastuffs : MonoBehaviour
                 SwitchMenu(1);
             }
         }
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            
+            if(currentMenuId == 2)
+            {
+                attackManager.CalculateSpeed(arrowindex);
+            }
+            else
+            {
+                Debug.LogWarning("currentMenuId equals: " +currentMenuId);
+            }
+        }
     }
 
     public void SwitchMenu(int menuNumber)
     {
+        currentMenuId = menuNumber;
+
         menu1.menu.SetActive(menuNumber == 1);
         menu2.menu.SetActive(menuNumber == 2);
 
@@ -82,7 +99,6 @@ public class canvastuffs : MonoBehaviour
     {
         if (currentMenu.arrow == null || currentMenu.arrowstuffs == null || currentMenu.arrowstuffs.Length == 0)
         {
-
             return;
         }
 
