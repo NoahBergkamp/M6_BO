@@ -5,102 +5,40 @@ using UnityEngine;
 
 public class AttacksManager : MonoBehaviour
 {
-    [SerializeField] private Attacks[] playerAttacks, enemyAttacks;
     [SerializeField] private Pokemon enemy, player;
-    [SerializeField] private DamageCalculation calculate;
+    [SerializeField] PokemonScript enemyScript, playerScript;
 
-    private int playerChosenAttack;
-    private int enemyChosenAttack;
-    private int enemyHealth;
-    private int playerHealth;
-
-    private bool playerChoiceMade = true;
-    private bool enemyChoiceMade = true;
-    private Attacks playerAttack;
-    private Attacks enemyAttack;
-
-    private float finalDamage;
-
-
-    private int attackOrder;
-
-    
-    void Start()
+    private void Start()
     {
-        enemyHealth = (int)enemy.health;
-        playerHealth = (int)player.health;
-        playerChosenAttack = 1;
-        enemyChosenAttack = 0;
-        playerAttack = playerAttacks[playerChosenAttack];
-        enemyAttack = enemyAttacks[enemyChosenAttack];
+        CalculateSpeed();
     }
-
-    void Update()
-    {
-        if(playerChoiceMade && enemyChoiceMade)
-        {
-            CalculateSpeed();
-            playerChoiceMade = false;
-            enemyChoiceMade = false;
-        }
-    }
-
-    private void CalculateSpeed()
+    public void CalculateSpeed()
     {
         if (player.speed < enemy.speed)
         {
-            StartCoroutine(EnemyAttack());
-            StartCoroutine(PlayerAttack());
+            enemyScript.Attack();
+            playerScript.Attack();
         }
-        else if(player.speed > enemy.speed)
+        else if (player.speed > enemy.speed)
         {
-            StartCoroutine(PlayerAttack());
-            StartCoroutine(EnemyAttack());
+            playerScript.Attack();
+            enemyScript.Attack();
 
         }
         else
         {
-            attackOrder = UnityEngine.Random.Range(0, 1);
-            if(attackOrder == 0)
+            int attackOrder = UnityEngine.Random.Range(0, 1);
+            if (attackOrder == 0)
             {
-                StartCoroutine(EnemyAttack());
-                StartCoroutine(PlayerAttack());
+                enemyScript.Attack();
+                playerScript.Attack();
             }
             else
             {
-                StartCoroutine(PlayerAttack());
-                StartCoroutine(EnemyAttack());
+                playerScript.Attack();
+                enemyScript.Attack();
             }
         }
     }
-    
-    public IEnumerator PlayerAttack()
-    {
-        finalDamage = calculate.Damage(
-            player.lvl,
-            enemy.defense,
-            player.attack,
-            playerAttack.power,
-            playerAttack.attackType,
-            enemy.type1,
-            player.type2);
-        Debug.Log("PlayerDamage: " + finalDamage);
-        yield return new WaitForSeconds(2);
-        enemyHealth -= (int)finalDamage;
-    }
-
-    public IEnumerator EnemyAttack()
-    {
-        finalDamage = calculate.Damage(
-            enemy.lvl, 
-            player.defense,
-            enemy.attack,
-            enemyAttack.power, 
-            enemyAttack.attackType, 
-            player.type1, 
-            enemy.type2);
-        Debug.Log("EnemyDamage: " + finalDamage);
-        yield return new WaitForSeconds(2);
-        playerHealth -= (int)finalDamage;
-    }
 }
+    

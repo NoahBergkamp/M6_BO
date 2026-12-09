@@ -1,0 +1,50 @@
+using Unity.VisualScripting;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class PokemonScript : MonoBehaviour
+{
+    [Header("Pokemon Stats")]
+    public Pokemon stats;
+
+    [Header("Attack Settings")]
+    [SerializeField] private Attacks[] attackChoices;
+    [SerializeField] private Attacks attackStat;
+    private int attackIndex;
+    public Slider healthSlider;
+
+    [Header("Enemy Stats")]
+    [SerializeField] PokemonScript enemyStat;
+
+    [Header("References")]
+    public DamageCalculation calculate;
+    private float health;
+    private float finalDamage;
+
+
+    private void Start()
+    {
+        
+        health = stats.health;
+        healthSlider.maxValue = health;
+        
+    }
+    private void Update()
+    {
+        
+    }
+    public void Attack()
+    {
+        attackStat = attackChoices[attackIndex];
+        finalDamage = calculate.Damage(
+            stats.lvl,
+            enemyStat.stats.defense,
+            stats.attack,
+            attackStat.power,
+            attackStat.attackType,
+            enemyStat.stats.type1,
+            enemyStat.stats.type2);
+        health -= finalDamage;
+        healthSlider.value = health;
+    }
+}

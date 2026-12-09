@@ -4,7 +4,7 @@ using static Attacks;
 
 public class DamageCalculation : MonoBehaviour
 {
-    [SerializeField] private AttacksManager attacksManager;
+
         [SerializeField] private TypeEffectiveness TypeMult;
     private float typeMult;
     private float baseDamage;
@@ -29,7 +29,7 @@ public class DamageCalculation : MonoBehaviour
         damageDealt = critMult * typeMult * STAB * dmgMult;
 
         Debug.Log($"lvl: {lvl}\ndefense: {defense}\n damage:{power}\n typeMult: {typeMult}\n critMult:{critMult}\n baseDamage:{baseDamage}\n defenseMult: {defenseMult}\n LvlMult:{lvlMult}\n damage Dealt" );
-
+        Debug.Log(damageDealt);
         return damageDealt;
     }
     private void CritCalc()

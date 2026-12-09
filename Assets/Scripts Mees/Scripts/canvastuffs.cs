@@ -25,7 +25,14 @@ public class canvastuffs : MonoBehaviour
 
     private void Update()
     {
-
+        if (arrowindex < 0)
+        {
+            arrowindex = currentMenu.arrowstuffs.Length - 1;
+        }
+        else if (arrowindex >= currentMenu.arrowstuffs.Length)
+        {
+            arrowindex = 0;
+        }
         MenuData active = menu2.menu.activeInHierarchy ? menu2 : menu1;
         if (active != currentMenu)
         {

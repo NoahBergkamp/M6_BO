@@ -8,11 +8,14 @@ public class hpHandler : MonoBehaviour
     [SerializeField] private Slider HealthSlider;
     [SerializeField] private Graphic FillImage;
     private AttacksManager attacksManager;
- 
 
-    void Start()
+    public float HealthValue
     {
-        attacksManager = GetComponent<AttacksManager>();
+        get { return Health; }
+    }
+    void Awake()
+    {
+        attacksManager = FindAnyObjectByType<AttacksManager>();
 
 
         if (HealthSlider.fillRect != null)
@@ -29,9 +32,7 @@ public class hpHandler : MonoBehaviour
 
     void Update()
     {
-        HealthSlider.maxValue = Maxhealth;
-        HealthSlider.value = Health;
-
+         
         if (HealthSlider.value <= 25)
         {
             FillImage.color = Color.red;
