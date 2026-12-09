@@ -5,19 +5,13 @@ public class hpHandler : MonoBehaviour
 {
     private float Maxhealth = 100f;
     [SerializeField] private float Health;
-    [SerializeField] private Slider HealthSlider;
+    private Slider HealthSlider;
     [SerializeField] private Graphic FillImage;
-    private AttacksManager attacksManager;
+    [SerializeField] private PokemonScript pokemon;
 
-    public float HealthValue
-    {
-        get { return Health; }
-    }
     void Awake()
     {
-        attacksManager = FindAnyObjectByType<AttacksManager>();
-
-
+        
         if (HealthSlider.fillRect != null)
         {
             return;
@@ -26,13 +20,13 @@ public class hpHandler : MonoBehaviour
         {
             FillImage = CreateFill();
         }
-
+        Maxhealth = pokemon.Health;
         HealthSlider.maxValue = Maxhealth;
     }
 
     void Update()
     {
-         
+        
         if (HealthSlider.value <= 25)
         {
             FillImage.color = Color.red;

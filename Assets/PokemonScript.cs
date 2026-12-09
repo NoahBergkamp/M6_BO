@@ -19,6 +19,10 @@ public class PokemonScript : MonoBehaviour
     [Header("References")]
     public DamageCalculation calculate;
     private float health;
+    public float Health
+    {
+        get { return health; }
+    }
     private float finalDamage;
 
 
