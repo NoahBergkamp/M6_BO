@@ -25,20 +25,15 @@ public class PokemonScript : MonoBehaviour
     }
     private float finalDamage;
 
-
-    private void Start()
+    private void Awake()
     {
-        
         health = stats.health;
-        healthSlider.maxValue = health;
-        
+        Debug.Log("private health: " + health);
+        Debug.Log("public health: "+ Health);
     }
-    private void Update()
+    public void Attack( int attackIndex)
     {
-        
-    }
-    public void Attack()
-    {
+        Debug.Log("dealing damage");
         attackStat = attackChoices[attackIndex];
         finalDamage = calculate.Damage(
             stats.lvl,
@@ -50,5 +45,6 @@ public class PokemonScript : MonoBehaviour
             enemyStat.stats.type2);
         health -= finalDamage;
         healthSlider.value = health;
+        Debug.Log("damage dealt");
     }
 }

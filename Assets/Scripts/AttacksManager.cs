@@ -7,22 +7,22 @@ public class AttacksManager : MonoBehaviour
 {
     [SerializeField] private Pokemon enemy, player;
     [SerializeField] PokemonScript enemyScript, playerScript;
+    private int enemyAttackChoice;
 
-    private void Start()
+    public void CalculateSpeed(int attackChoiceMade)
     {
-        CalculateSpeed();
-    }
-    public void CalculateSpeed()
-    {
+        Debug.Log("calculating speed");
+        enemyAttackChoice = UnityEngine.Random.Range(0, 1);
+        int playerAttackChoice = attackChoiceMade;
         if (player.speed < enemy.speed)
         {
-            enemyScript.Attack();
-            playerScript.Attack();
+            enemyScript.Attack(enemyAttackChoice);
+            playerScript.Attack(playerAttackChoice);
         }
         else if (player.speed > enemy.speed)
         {
-            playerScript.Attack();
-            enemyScript.Attack();
+            playerScript.Attack(playerAttackChoice);
+            enemyScript.Attack(enemyAttackChoice);
 
         }
         else
@@ -30,13 +30,13 @@ public class AttacksManager : MonoBehaviour
             int attackOrder = UnityEngine.Random.Range(0, 1);
             if (attackOrder == 0)
             {
-                enemyScript.Attack();
-                playerScript.Attack();
+                enemyScript.Attack(enemyAttackChoice);
+                playerScript.Attack(playerAttackChoice);
             }
             else
             {
-                playerScript.Attack();
-                enemyScript.Attack();
+                playerScript.Attack(playerAttackChoice);
+                enemyScript.Attack(enemyAttackChoice);
             }
         }
     }

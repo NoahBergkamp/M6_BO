@@ -1808,8 +1808,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::hpHandler
   Health: 0
-  HealthSlider: {fileID: 506296990}
   FillImage: {fileID: 677274756}
+  pokemon: {fileID: 1475182517}
 --- !u!114 &506296990
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1849,7 +1849,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 506296991}
   m_FillRect: {fileID: 677274755}
   m_HandleRect: {fileID: 0}
@@ -1860,19 +1860,7 @@ MonoBehaviour:
   m_Value: 100
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 506296989}
-        m_TargetAssemblyTypeName: hpHandler, Assembly-CSharp
-        m_MethodName: 
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &506296991
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4740,7 +4728,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PokemonScript
   stats: {fileID: 11400000, guid: d2ba86960e3af6549bc798d87af0fed2, type: 2}
-  attackChoices: []
+  attackChoices:
+  - {fileID: 11400000, guid: 1160853eebd89e740bc6ccae70adaaed, type: 2}
+  - {fileID: 11400000, guid: c670471b701d94a47860594847426d64, type: 2}
+  - {fileID: 11400000, guid: 45fd11069cf6b0447896bdef8b465911, type: 2}
+  - {fileID: 11400000, guid: c114cd4107cba4549956066c4a67b9de, type: 2}
   attackStat: {fileID: 11400000, guid: c670471b701d94a47860594847426d64, type: 2}
   healthSlider: {fileID: 506296990}
   enemyStat: {fileID: 7014245}
@@ -4920,8 +4912,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::hpHandler
   Health: 0
-  HealthSlider: {fileID: 1557455116}
   FillImage: {fileID: 125173523}
+  pokemon: {fileID: 7014245}
 --- !u!114 &1557455116
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4961,7 +4953,7 @@ MonoBehaviour:
     m_PressedTrigger: Pressed
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
-  m_Interactable: 1
+  m_Interactable: 0
   m_TargetGraphic: {fileID: 1557455117}
   m_FillRect: {fileID: 125173522}
   m_HandleRect: {fileID: 0}
@@ -5520,7 +5512,7 @@ GameObject:
   - component: {fileID: 1923777960}
   - component: {fileID: 1923777961}
   m_Layer: 0
-  m_Name: dedede
+  m_Name: UI
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

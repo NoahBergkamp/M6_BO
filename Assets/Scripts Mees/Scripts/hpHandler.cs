@@ -9,17 +9,11 @@ public class hpHandler : MonoBehaviour
     [SerializeField] private Graphic FillImage;
     [SerializeField] private PokemonScript pokemon;
 
-    void Awake()
+    void Start()
     {
-        
-        if (HealthSlider.fillRect != null)
-        {
-            return;
-        }
-        else
-        {
-            FillImage = CreateFill();
-        }
+        HealthSlider = GetComponent<Slider>();
+
+        Debug.Log("recieved health" + Maxhealth);
         Maxhealth = pokemon.Health;
         HealthSlider.maxValue = Maxhealth;
     }
@@ -27,11 +21,12 @@ public class hpHandler : MonoBehaviour
     void Update()
     {
         
-        if (HealthSlider.value <= 25)
+        if (HealthSlider.value <= 25 * Maxhealth/100)
         {
+            Debug.Log("damage shown");
             FillImage.color = Color.red;
         }
-        else if (HealthSlider.value <= 50)
+        else if (HealthSlider.value <= 50 * Maxhealth / 100)
         {
             FillImage.color = Color.yellow;
         }
