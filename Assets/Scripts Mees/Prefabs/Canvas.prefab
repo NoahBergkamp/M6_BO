@@ -35,8 +35,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 600, y: 300}
-  m_SizeDelta: {x: 550, y: 280}
+  m_AnchoredPosition: {x: 600, y: 325}
+  m_SizeDelta: {x: 550, y: 340}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5336864525880543699
 CanvasRenderer:
@@ -66,7 +66,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 492294312700710392, guid: bd8ba4fb8f285ab4b8207a7fceffc923, type: 3}
+  m_Sprite: {fileID: 1854298583623055371, guid: e77848958b9640e4c870bc8295fb4dd8, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -207,7 +207,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -0.00010678844, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -281,8 +281,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: -4292380167764804067, guid: 13f8623ae0ac5544c81c8f7f164a7ffb, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -509,7 +509,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 716.3823, y: -306}
+  m_AnchoredPosition: {x: 716.3823, y: -304}
   m_SizeDelta: {x: 367.2354, y: 81.2748}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8581131701583463068
@@ -540,7 +540,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 714635201710996968, guid: e9e03cb748d785447b748c5b19cfd04f, type: 3}
+  m_Sprite: {fileID: -389020921049000441, guid: d3a6d5a497db2ca4fb72de69a921bde5, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -734,7 +734,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5874802220460423775, guid: 4839a78b54df0c848bd82ee2a3bfc8d0, type: 3}
+  m_Sprite: {fileID: -835847277873010870, guid: d862bcb45e4e1444b851db9b0471fcab, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -920,7 +920,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -2800008322751044873, guid: 5dfaa84d2f24e3547b133c4f3dcaa37c, type: 3}
+  m_Sprite: {fileID: -3597471587716423704, guid: b62d1ef10ef93c04b8b08f1f9a6412d3, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1042,8 +1042,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 5772749498679784106, guid: 7f6540e83ffc5944da266e5acc100bd1, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -1171,7 +1171,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2001,7 +2001,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -34.547485, y: -42.903404}
+  m_AnchoredPosition: {x: 11, y: -50}
   m_SizeDelta: {x: 90.2686, y: 46.6621}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1528058133160853578
@@ -2105,9 +2105,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfa2bbf885256bf459be39f6d7744d14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::hpHandler
-  HealthSlider: {fileID: 4368260827201489053}
+  Health: 0
   FillImage: {fileID: 8083324179313672856}
-  HealthText: {fileID: 4743166474716465114}
+  pokemon: {fileID: 0}
 --- !u!1 &5996557517147006982
 GameObject:
   m_ObjectHideFlags: 0
@@ -2144,8 +2144,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -596, y: -300}
-  m_SizeDelta: {x: 550, y: 280}
+  m_AnchoredPosition: {x: -600, y: -325}
+  m_SizeDelta: {x: 550, y: 340}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3110358120494204288
 CanvasRenderer:
@@ -2175,7 +2175,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 492294312700710392, guid: bd8ba4fb8f285ab4b8207a7fceffc923, type: 3}
+  m_Sprite: {fileID: -7824984903558475522, guid: 71650a1c88ccd5446a613e1cd0b79e58, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2260,7 +2260,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2465,8 +2465,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 8997685444969722684, guid: f3775010093b2564ab3c80d4c0fca517, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -2724,8 +2724,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 5772749498679784106, guid: 7f6540e83ffc5944da266e5acc100bd1, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -2990,7 +2990,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -3090,7 +3090,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -34.987793, y: -43}
+  m_AnchoredPosition: {x: -5, y: -50}
   m_SizeDelta: {x: 89.9144, y: 46.0372}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &961704571278145165
@@ -3194,9 +3194,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfa2bbf885256bf459be39f6d7744d14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::hpHandler
-  HealthSlider: {fileID: 382311241402626934}
+  Health: 0
   FillImage: {fileID: 4562775832226333112}
-  HealthText: {fileID: 5663837519692974930}
+  pokemon: {fileID: 0}
 --- !u!1 &7897593073055935793
 GameObject:
   m_ObjectHideFlags: 0
@@ -3252,7 +3252,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &4823832765547278545
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3384,8 +3384,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 740.1288, y: -216}
-  m_SizeDelta: {x: 414.7283, y: 81.2748}
+  m_AnchoredPosition: {x: 717.19, y: -216}
+  m_SizeDelta: {x: 368.85, y: 81.2748}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &995601855759191018
 CanvasRenderer:
@@ -3415,7 +3415,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -8168638880315551705, guid: 1adc531f018866749a6b583a64155666, type: 3}
+  m_Sprite: {fileID: 3382398794507132434, guid: fbc80e53b7482ef4daed6f60ce110a93, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3699,7 +3699,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:

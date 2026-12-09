@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e9e03cb748d785447b748c5b19cfd04f
+guid: e77848958b9640e4c870bc8295fb4dd8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 714635201710996968
-    second: Pokemon_0
+      213: 1854298583623055371
+    second: EnemyHealth_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Pokemon_0
+      name: EnemyHealth_0
       rect:
         serializedVersion: 2
-        x: 436
-        y: 425
-        width: 1048
-        height: 230
+        x: 1261
+        y: 667
+        width: 631
+        height: 390
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8ed39fdfde4eae900800000000000000
-      internalID: 714635201710996968
+      spriteID: b08bc50ccbacbb910800000000000000
+      internalID: 1854298583623055371
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 8b2abfecd74ab4a458bc77910d80d1f2
+    spriteID: 2d1e27462a3059a418f3d566aa12caa6
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Pokemon_0: 714635201710996968
+      EnemyHealth_0: 1854298583623055371
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

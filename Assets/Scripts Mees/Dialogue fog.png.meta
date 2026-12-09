@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1adc531f018866749a6b583a64155666
+guid: a88ba673343686c4e89e2302b280bf17
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8168638880315551705
-    second: Fight_0
+      213: 8170885878551334116
+    second: Dialogue fog_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fight_0
+      name: Dialogue fog_0
       rect:
         serializedVersion: 2
-        x: 471
-        y: 658
-        width: 445
-        height: 75
+        x: 1005
+        y: 1381
+        width: 2951
+        height: 746
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 720d858b73a23ae80800000000000000
-      internalID: -8168638880315551705
+      spriteID: 4ecce435a61d46170800000000000000
+      internalID: 8170885878551334116
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 2409ab2b2b177034299900e1ab5b8488
+    spriteID: c068232f6f83bf941bd693b3cba97387
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Fight_0: -8168638880315551705
+      Dialogue fog_0: 8170885878551334116
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

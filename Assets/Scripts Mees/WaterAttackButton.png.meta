@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 4839a78b54df0c848bd82ee2a3bfc8d0
+guid: 7f6540e83ffc5944da266e5acc100bd1
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5874802220460423775
-    second: Untitled-1 _0
+      213: 5772749498679784106
+    second: WaterAttackButton_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Untitled-1 _0
+      name: WaterAttackButton_0
       rect:
         serializedVersion: 2
-        x: 409
-        y: 426
-        width: 1102
-        height: 228
+        x: 1330
+        y: 502
+        width: 514
+        height: 125
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f5a38345e7d778150800000000000000
-      internalID: 5874802220460423775
+      spriteID: aa27f1e651dec1050800000000000000
+      internalID: 5772749498679784106
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 3310a4a1a79a8ca43a1bf44e791ae2c8
+    spriteID: 01f79ad0fbc47de46a08f2146108515f
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Untitled-1 _0: 5874802220460423775
+      WaterAttackButton_0: 5772749498679784106
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

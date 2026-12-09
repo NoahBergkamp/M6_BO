@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: bd8ba4fb8f285ab4b8207a7fceffc923
+guid: b62d1ef10ef93c04b8b08f1f9a6412d3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 492294312700710392
-    second: Healthbar_0
+      213: -3597471587716423704
+    second: BagButton_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Healthbar_0
+      name: BagButton_0
       rect:
         serializedVersion: 2
-        x: 173
-        y: 119
-        width: 1455
-        height: 842
+        x: 480
+        y: 780
+        width: 396
+        height: 82
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8fd8871b11bf4d600800000000000000
-      internalID: 492294312700710392
+      spriteID: 8ef1a94b6a6331ec0800000000000000
+      internalID: -3597471587716423704
       vertices: []
       indices: 
       edges: []
@@ -127,7 +127,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 70cd641b8cf9e8346b3d410bc32ebb09
+    spriteID: d50c030aabfd54141bf8c9ee7f73f7f3
     internalID: 0
     vertices: []
     indices: 
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Healthbar_0: 492294312700710392
+      BagButton_0: -3597471587716423704
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
