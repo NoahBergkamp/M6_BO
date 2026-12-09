@@ -1,20 +1,17 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-
 public class hpHandler : MonoBehaviour
 {
     private float Maxhealth = 100f;
-    private float Health = 100f;
-    [SerializeField] private Slider HealthSlider;
+    [SerializeField] private float Health;
+    private Slider HealthSlider;
     [SerializeField] private Graphic FillImage;
-    [SerializeField] private TMPro.TextMeshProUGUI HealthText;
+    [SerializeField] private PokemonScript pokemon;
 
-
-    void Start()
+    void Awake()
     {
-        HealthSlider.maxValue = Maxhealth;
-
+        
         if (HealthSlider.fillRect != null)
         {
             return;
@@ -23,19 +20,13 @@ public class hpHandler : MonoBehaviour
         {
             FillImage = CreateFill();
         }
-
+        Maxhealth = pokemon.Health;
         HealthSlider.maxValue = Maxhealth;
     }
 
     void Update()
     {
-        HealthSlider.value = Health;
-
-        if (Input.GetKeyDown(KeyCode.Space))
-        {
-            TakeDamage();
-        }
-
+        
         if (HealthSlider.value <= 25)
         {
             FillImage.color = Color.red;
@@ -48,8 +39,6 @@ public class hpHandler : MonoBehaviour
         {
             FillImage.color = Color.green;
         }
-
-        HealthText.text = $"{Health}/{Maxhealth}";
     }
     private Image CreateFill()
     {
@@ -71,10 +60,5 @@ public class hpHandler : MonoBehaviour
 
         HealthSlider.fillRect = rt;
         return fillGO.GetComponent<Image>();
-    }
-
-    private void TakeDamage()
-    {
-        Health -= 10f;
     }
 }

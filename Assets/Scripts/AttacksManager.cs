@@ -5,60 +5,40 @@ using UnityEngine;
 
 public class AttacksManager : MonoBehaviour
 {
-    [SerializeField] private Attacks[] playerAttacks, enemyAttacks;
     [SerializeField] private Pokemon enemy, player;
-    [SerializeField] private DamageCalculation calculate;
+    [SerializeField] PokemonScript enemyScript, playerScript;
 
-    private int playerChosenAttack;
-    private int enemyChosenAttack;
-
-    private bool playerChoiceMade;
-    private bool enemyChoiceMade;
-    private Attacks playerAttack;
-    private Attacks enemyAttack;
-
-
-    private int attackOrder;
-    void Start()
+    private void Start()
     {
-        playerChosenAttack = 1;
-        enemyChosenAttack = 3;
-        playerAttack = playerAttacks[playerChosenAttack];
-        enemyAttack = enemyAttacks[enemyChosenAttack];
+        CalculateSpeed();
     }
-
-    void Update()
+    public void CalculateSpeed()
     {
-        if(playerChoiceMade && enemyChoiceMade)
+        if (player.speed < enemy.speed)
         {
-            CalculateSpeed();
+            enemyScript.Attack();
+            playerScript.Attack();
         }
-    }
-
-    private void CalculateSpeed()
-    {
-        if (playerAttack.speed < enemyAttack.speed)
+        else if (player.speed > enemy.speed)
         {
-            //StartCoroutine(PlayerAttack());
-        }
-        else if(playerAttack.speed > enemyAttack.speed)
-        {
+            playerScript.Attack();
+            enemyScript.Attack();
 
         }
         else
         {
-            attackOrder = UnityEngine.Random.Range(0, 1);
+            int attackOrder = UnityEngine.Random.Range(0, 1);
+            if (attackOrder == 0)
+            {
+                enemyScript.Attack();
+                playerScript.Attack();
+            }
+            else
+            {
+                playerScript.Attack();
+                enemyScript.Attack();
+            }
         }
     }
-    
-    public IEnumerator PlayerAttack()
-    {
-        calculate.Damage(player.lvl, enemy.defense, playerAttack.damage,player.power, Attacks.AttackType.water , Pokemon.priType.grass, Pokemon.priType.water);
-        yield return new WaitForSeconds(2);
-    }
-
-    public IEnumerator EnemyAttack()
-    {
-        yield return new WaitForSeconds(2);
-    }
 }
+    
