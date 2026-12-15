@@ -5,13 +5,20 @@ using UnityEngine.SceneManagement;
 public class ChangeScript : MonoBehaviour
 {
     FadeInOut fade;
+    HpHandler hpHandler;
+   
+    
     void Start()
     {
         fade = FindAnyObjectByType<FadeInOut>();
+        hpHandler = FindAnyObjectByType<HpHandler>();
     }
     private void Update()
     {
-        Die();
+        if (hpHandler.Health <= 0)
+        {
+            Die();
+        }
     }
     public IEnumerator ChangeScene()
     {
@@ -21,9 +28,6 @@ public class ChangeScript : MonoBehaviour
     }
     public void Die()
     {
-        if (Input.GetKeyDown(KeyCode.F))
-        {
-            StartCoroutine(ChangeScene());
-        }
+        StartCoroutine(ChangeScene());
     }
 }

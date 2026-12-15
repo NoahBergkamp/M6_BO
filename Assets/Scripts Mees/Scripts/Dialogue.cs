@@ -44,6 +44,6 @@ public class Dialogue : MonoBehaviour
     }
     public void Restart()
     {
-        SceneManager.LoadScene("Mees");
+        SceneManager.LoadScene("NoahScene");
     }
 }
