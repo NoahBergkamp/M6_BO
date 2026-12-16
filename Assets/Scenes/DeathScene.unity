@@ -710,7 +710,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1023779041}
-  - component: {fileID: 1023779044}
   - component: {fileID: 1023779043}
   - component: {fileID: 1023779042}
   m_Layer: 0
@@ -764,18 +763,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc1525e7558a0044ca66b74163452597, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChangeScript
---- !u!114 &1023779044
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1023779040}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5ac189c416d42764090d00f7c190972c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DeathScreen
 --- !u!1 &1105944729
 GameObject:
   m_ObjectHideFlags: 0

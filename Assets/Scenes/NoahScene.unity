@@ -1807,7 +1807,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfa2bbf885256bf459be39f6d7744d14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::hpHandler
-  Health: 0
   FillImage: {fileID: 677274756}
   pokemon: {fileID: 1475182517}
 --- !u!114 &506296990
@@ -4911,7 +4910,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bfa2bbf885256bf459be39f6d7744d14, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::hpHandler
-  Health: 0
   FillImage: {fileID: 125173523}
   pokemon: {fileID: 7014245}
 --- !u!114 &1557455116

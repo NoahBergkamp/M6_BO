@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class HpHandler : MonoBehaviour
 {
     private float Maxhealth = 100f;
-    private float health; 
+    private float health = 100f; 
     public float Health
     {
         get { return health; }
