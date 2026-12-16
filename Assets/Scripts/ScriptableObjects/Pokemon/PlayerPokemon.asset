@@ -12,8 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0fc18b1542a548c4c8fbaf88441ad414, type: 3}
   m_Name: PlayerPokemon
   m_EditorClassIdentifier: Assembly-CSharp::Pokemon
-  hp: 200
-  health: 100
+  health: 200
   defense: 80
   attack: 80
   speed: 100

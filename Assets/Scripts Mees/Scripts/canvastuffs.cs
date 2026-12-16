@@ -68,7 +68,7 @@ public class canvastuffs : MonoBehaviour
             
             if(currentMenuId == 2)
             {
-                attackManager.CalculateSpeed(arrowindex);
+                attackManager.StartCoroutine(attackManager.CalculateSpeed(arrowindex));
             }
             else
             {
