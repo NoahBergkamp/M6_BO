@@ -1,10 +1,20 @@
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class hpHandler : MonoBehaviour
+public class HpHandler : MonoBehaviour
 {
-    private float Maxhealth;
-    [SerializeField] private float Health;
+    private float Maxhealth = 100f;
+    [SerializeField] private float health;
+    public float Health
+    {
+        get { return health; }
+        set
+        {
+            health = Mathf.Clamp(value, 0, Maxhealth);
+            HealthSlider.value = health;
+        }
+    }
     private Slider HealthSlider;
     [SerializeField] private Graphic FillImage;
     [SerializeField] private PokemonScript pokemonScript;
@@ -34,6 +44,11 @@ public class hpHandler : MonoBehaviour
         else
         {
             FillImage.color = Color.green;
+        }
+
+        if (Input.GetKey(KeyCode.Space))
+        {
+            Health -= 5f;
         }
     }
     private Image CreateFill()
