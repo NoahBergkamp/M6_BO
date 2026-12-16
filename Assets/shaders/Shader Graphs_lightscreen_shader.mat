@@ -65,7 +65,7 @@ Material:
     - _ZWrite: 0
     - _ZWriteControl: 0
     m_Colors:
-    - _BorderColor: {r: 0.17263001, g: 0.045703076, b: 0.18490559, a: 1}
+    - _BorderColor: {r: 0.05276816, g: 0.011854757, b: 0.05660379, a: 1}
     - _DotsColor: {r: 0.16699132, g: 0.080491215, b: 0.4490565, a: 1}
     - _DotsTiling: {r: 0, g: 0, b: 0, a: 0}
     - _NoiseSpeed: {r: 0, g: 2.21, b: 0, a: 0}
