@@ -183,6 +183,10 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 3992cd97bad321241ab79831ac4fe737, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: aae887d022f44a04487a09528bbf75e3, type: 2}
     - target: {fileID: 919132149155446097, guid: 3992cd97bad321241ab79831ac4fe737, type: 3}
       propertyPath: m_Name
       value: lightscreen_model
