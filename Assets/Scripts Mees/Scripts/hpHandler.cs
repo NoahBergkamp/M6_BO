@@ -3,18 +3,19 @@ using UnityEngine.UI;
 
 public class hpHandler : MonoBehaviour
 {
-    private float Maxhealth = 100f;
+    private float Maxhealth;
     [SerializeField] private float Health;
     private Slider HealthSlider;
     [SerializeField] private Graphic FillImage;
-    [SerializeField] private PokemonScript pokemon;
+    [SerializeField] private PokemonScript pokemonScript;
+    [SerializeField] private Pokemon pokemon;
 
+    private
     void Start()
     {
         HealthSlider = GetComponent<Slider>();
-
-        Debug.Log("recieved health" + Maxhealth);
-        Maxhealth = pokemon.Health;
+        Maxhealth = pokemon.health;
+        Debug.Log("recieved health " + Maxhealth);
         HealthSlider.maxValue = Maxhealth;
     }
 
