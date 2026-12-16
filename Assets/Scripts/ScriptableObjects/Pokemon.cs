@@ -4,8 +4,6 @@ using UnityEngine;
 public class Pokemon : ScriptableObject
 {
 
-    public int hp;
-
     public float health;
     public float defense;
     public float attack;

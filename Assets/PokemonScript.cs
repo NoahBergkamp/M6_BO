@@ -6,7 +6,6 @@ public class PokemonScript : MonoBehaviour
 {
     [Header("Pokemon Stats")]
     public Pokemon stats;
-
     [Header("Attack Settings")]
     [SerializeField] private Attacks[] attackChoices;
     [SerializeField] private Attacks attackStat;
@@ -15,6 +14,7 @@ public class PokemonScript : MonoBehaviour
 
     [Header("Enemy Stats")]
     [SerializeField] PokemonScript enemyStat;
+    [SerializeField] SliderUIscript sliderUI;
 
     [Header("References")]
     public DamageCalculation calculate;
@@ -28,12 +28,9 @@ public class PokemonScript : MonoBehaviour
     private void Awake()
     {
         health = stats.health;
-        Debug.Log("private health: " + health);
-        Debug.Log("public health: "+ Health);
     }
     public void Attack( int attackIndex)
     {
-        Debug.Log("dealing damage");
         attackStat = attackChoices[attackIndex];
         finalDamage = calculate.Damage(
             stats.lvl,
@@ -44,7 +41,6 @@ public class PokemonScript : MonoBehaviour
             enemyStat.stats.type1,
             enemyStat.stats.type2);
         health -= finalDamage;
-        healthSlider.value = health;
         Debug.Log("damage dealt");
     }
 }

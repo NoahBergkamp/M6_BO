@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class HpHandler : MonoBehaviour
 {
     private float Maxhealth = 100f;
-    private float health; 
+    [SerializeField] private float health;
     public float Health
     {
         get { return health; }
@@ -17,14 +17,15 @@ public class HpHandler : MonoBehaviour
     }
     private Slider HealthSlider;
     [SerializeField] private Graphic FillImage;
-    [SerializeField] private PokemonScript pokemon;
+    [SerializeField] private PokemonScript pokemonScript;
+    [SerializeField] private Pokemon pokemon;
 
+    private
     void Start()
     {
         HealthSlider = GetComponent<Slider>();
-
-        Debug.Log("recieved health" + Maxhealth);
-        Maxhealth = pokemon.Health;
+        Maxhealth = pokemon.health;
+        Debug.Log("recieved health " + Maxhealth);
         HealthSlider.maxValue = Maxhealth;
     }
 
